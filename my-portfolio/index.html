@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Clairey Anne Belen | Portfolio</title>
+</head>
+<body class="overflow-x-hidden">
+  <div class="flex flex-col min-h-screen">
+    <section class="relative h-screen w-full bg-[#fdf9f1] overflow-hidden">
+      <!-- NAVBAR -->
+      <nav class="relative z-20 flex items-center justify-between w-full px-4 py-3 sm:px-6 sm:py-4 md:px-10 md:py-6">
+        <img 
+          src="public/logo.png" 
+          alt="Eyre Crafts Logo"
+          class="h-8 w-auto sm:h-10 md:h-12"
+        />
+
+      
+        <div class="hidden md:flex items-center gap-6">
+          <ul class="flex items-center gap-8 px-10 py-3 rounded-full bg-[#FFE6C9] text-[#7A3E1D] text-sm font-medium shadow-sm">
+            <li class="nav-item"><a href="#about" class="text-[#7A3E1D] hover:text-[#7A3E1D]" style="color: #7A3E1D !important;">About</a></li>
+            <li class="nav-item"><a href="#skills" class="text-[#7A3E1D] hover:text-[#7A3E1D]" style="color: #7A3E1D !important;">Skills</a></li>
+            <li class="nav-item"><a href="#projects" class="text-[#7A3E1D] hover:text-[#7A3E1D]" style="color: #7A3E1D !important;">Projects</a></li>
+            <li class="nav-item"><a href="#reflection" class="text-[#7A3E1D] hover:text-[#7A3E1D]" style="color: #7A3E1D !important;">Reflection</a></li>
+          </ul>
+
+          <button class="flex items-center gap-3 px-6 py-3 rounded-full bg-[#FFE6C9] text-[#7A3E1D] text-sm font-medium shadow-sm" onclick="scrollToSection('contact')">
+            <span class="relative flex h-3 w-3">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+            </span>
+            Let's Talk
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-button" class="text-[#7A3E1D] focus:outline-none transition-transform duration-300">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+    
+      <div id="mobile-menu" class="md:hidden hidden bg-[#FFE6C9] mx-4 mt-2 rounded-xl p-3 shadow-lg transition-all duration-300 ease-in-out sm:mx-6 sm:mt-3 md:mx-10 md:mt-4">
+        <ul class="flex flex-col items-center gap-2 sm:gap-3">
+          <li class="nav-item py-1.5 w-full text-center"><a href="#about" class="text-[#7A3E1D] text-xs sm:text-sm font-medium hover:text-[#7A3E1D] block" style="color: #7A3E1D !important;">About</a></li>
+          <li class="nav-item py-1.5 w-full text-center"><a href="#skills" class="text-[#7A3E1D] text-xs sm:text-sm font-medium hover:text-[#7A3E1D] block" style="color: #7A3E1D !important;">Skills</a></li>
+          <li class="nav-item py-1.5 w-full text-center"><a href="#projects" class="text-[#7A3E1D] text-xs sm:text-sm font-medium hover:text-[#7A3E1D] block" style="color: #7A3E1D !important;">Projects</a></li>
+          <li class="nav-item py-1.5 w-full text-center"><a href="#reflection" class="text-[#7A3E1D] text-xs sm:text-sm font-medium hover:text-[#7A3E1D] block" style="color: #7A3E1D !important;">Reflection</a></li>
+          <li class="py-1.5 w-full">
+            <button class="flex items-center justify-center gap-2 px-4 py-2 sm:gap-3 sm:px-6 sm:py-3 rounded-full bg-white text-[#7A3E1D] text-xs sm:text-sm font-medium shadow-sm w-full" onclick="scrollToSection('contact')">
+              <span class="relative flex h-2 w-2 sm:h-3 sm:w-3">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 sm:h-3 sm:w-3 bg-green-500"></span>
+              </span>
+              Let's Talk
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="relative z-10 flex-1 flex items-center w-full">
+        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-10 grid md:grid-cols-2 items-center">
+
+        
+          <div class="max-w-md mx-auto md:mx-0 text-center md:text-left mb-6 md:mb-0">
+            
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-[#7A3E1D] leading-tight font-['Comic_Sans_MS',cursive]">
+              OLA! This is <br />
+              <span class="text-[#f18c9b] font-['Pacifico',cursive]">Clairey Anne Belen</span>
+            </h1>
+
+            <!-- Introduction/Home Section -->
+            <p class="mt-3 sm:mt-4 md:mt-6 text-xs sm:text-sm md:text-base text-[#7A3E1D]/80 max-w-md mx-auto md:mx-0 text-justify leading-relaxed">
+              A student, digital artist, student leader, and public speaker who blends creativity with technology to create meaningful digital experiences. I enjoy working on projects where design and functionality come together, creating interfaces that feel warm, intentional, and easy to use. As an IT student, I value learning through experimentation and growth, turning ideas into real and purposeful digital solutions.
+            </p>
+
+       
+            <div class="mt-4 sm:mt-5 md:mt-6 flex flex-wrap gap-1.5 sm:gap-2 md:gap-3 justify-center md:justify-start">
+              <span class="bg-[#EC4899]/20 text-[#EC4899] px-2 py-1 sm:px-3 sm:py-1.5 md:px-4 md:py-2 rounded-full text-xs sm:text-sm font-semibold">IT Student</span>
+              <span class="bg-[#7A3E1D]/20 text-[#7A3E1D] px-2 py-1 sm:px-3 sm:py-1.5 md:px-4 md:py-2 rounded-full text-xs sm:text-sm font-semibold">UI/UX Designer</span>
+              <span class="bg-[#F59E0B]/20 text-[#F59E0B] px-2 py-1 sm:px-3 sm:py-1.5 md:px-4 md:py-2 rounded-full text-xs sm:text-sm font-semibold">Public Speaker</span>
+            </div>
+          </div>
+
+       
+          <div class="relative flex justify-center md:justify-end h-full">
+            <div class="absolute inset-0 flex justify-end items-center overflow-hidden z-0 md:block hidden">
+                <span class="bubble" style="left:10%; width:20px; height:20px; background: rgba(255,100,150,0.6); animation-duration:7s;"></span>
+                <span class="bubble" style="left:25%; width:35px; height:35px; background: rgba(100,200,255,0.5); animation-duration:10s;"></span>
+                <span class="bubble" style="left:40%; width:15px; height:15px; background: rgba(150,255,100,0.6); animation-duration:6s;"></span>
+                <span class="bubble" style="left:55%; width:30px; height:30px; background: rgba(255,255,100,0.5); animation-duration:9s;"></span>
+                <span class="bubble" style="left:70%; width:25px; height:25px; background: rgba(255,150,255,0.6); animation-duration:8s;"></span>
+                <span class="bubble" style="left:85%; width:40px; height:40px; background: rgba(100,255,255,0.5); animation-duration:12s;"></span>
+            </div>
+
+            <div class="relative flex items-center z-10">
+                <img 
+                  src="public/profile.png" 
+                  alt="Profile Picture" 
+                  class="w-48 sm:w-64 md:w-[300px] max-w-full object-contain"
+                />
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+   
+      <div class="absolute bottom-0 left-0 w-full overflow-hidden">
+        <img 
+          src="public/wavebg.png"
+          alt="Wave Background"
+          class="block w-full h-auto object-cover"
+        />
+      </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="relative w-full bg-gradient-to-br from-[#fdefc7] to-[#f8e4a9] py-8 sm:py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-10">
+        <div class="text-center mb-6 sm:mb-8">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-[#7A3E1D]">About <span class="text-[#f18c9b]">Me</span></h2>
+          <div class="w-16 sm:w-20 md:w-24 h-1 bg-[#f18c9b] mx-auto mt-2"></div>
+        </div>
+        
+        <div class="flex flex-col md:flex-row items-center gap-6 sm:gap-8 md:gap-10">
+   
+          <div class="w-full md:w-2/3 bg-white rounded-xl sm:rounded-2xl shadow-lg sm:shadow-xl p-4 sm:p-6 md:p-8 transition-all duration-300 hover:shadow-2xl group">
+            <div class="space-y-3 sm:space-y-4">
+              <h3 class="text-base sm:text-lg md:text-xl font-semibold text-[#7A3E1D] text-center mb-3 sm:mb-4 md:mb-6">Who am I?</h3>
+              
+              <div class="space-y-3 sm:space-y-4">
+                <div>
+                  <p class="text-[#7A3E1D]/80 leading-relaxed text-center text-xs sm:text-sm md:text-base">
+                    I'm Clairey Anne Belen, an IT student with a passion for creativity and technology. I enjoy building websites and expressing ideas through digital art.
+                  </p>
+                  
+                  <div class="pt-2">
+                    <h4 class="text-sm sm:text-base md:text-lg font-semibold text-[#7A3E1D] mb-2 sm:mb-3 md:mb-4 text-center">Biggest Accomplishment So Far</h4>
+                    <p class="text-[#7A3E1D]/80 text-center mb-2 sm:mb-3 md:mb-4 text-xs sm:text-sm md:text-base">
+                      One of my biggest accomplishments is developing web-based systems for academic projects. Through these projects, I was able to apply my skills in web development and gain hands-on experience in creating functional and practical applications.
+                    </p>
+                    
+                    <h4 class="text-sm sm:text-base md:text-lg font-semibold text-[#7A3E1D] mb-2 sm:mb-3 md:mb-4 text-center">Area of Interest</h4>
+                    <ul class="text-[#7A3E1D]/80 space-y-1 max-w-md mx-auto text-xs sm:text-sm md:text-base">
+                      <li class="flex items-center justify-center"><span class="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-[#f18c9b] rounded-full mr-1.5 sm:mr-2 md:mr-3"></span>Web Development & Programming</li>
+                      <li class="flex items-center justify-center"><span class="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-[#f18c9b] rounded-full mr-1.5 sm:mr-2 md:mr-3"></span>UI/UX Design & Creative Arts</li>
+                      <li class="flex items-center justify-center"><span class="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-[#f18c9b] rounded-full mr-1.5 sm:mr-2 md:mr-3"></span>Public Speaking & Communication</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+
+            <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-[#f18c9b] to-[#EC4899] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+          </div>
+          
+      
+          <div class="w-full md:w-1/3 flex justify-center">
+            <img 
+              src="public/about.png" 
+              alt="About Chibi" 
+              class="w-48 sm:w-64 md:w-[350px] max-w-full object-contain"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="relative w-full bg-gradient-to-br from-[#fcf0e3] to-[#f5d8be] py-8 sm:py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-10">
+        <div class="text-center mb-6 sm:mb-8">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-[#7A3E1D]">My <span class="text-[#f18c9b]">Skills</span></h2>
+          <div class="w-16 sm:w-20 md:w-24 h-1 bg-[#f18c9b] mx-auto mt-2"></div>
+        </div>
+        
+        <div class="flex flex-col md:flex-row items-center gap-6 sm:gap-8 md:gap-10">
+  
+          <div class="w-full md:w-1/3 flex justify-center">
+            <img 
+              src="public/skills.png" 
+              alt="Skills Chibi" 
+              class="w-48 sm:w-64 md:w-[350px] max-w-full object-contain"
+            />
+          </div>
+          
+       
+          <div class="w-full md:w-1/2 bg-white rounded-xl sm:rounded-2xl shadow-lg sm:shadow-xl p-3 sm:p-4 md:p-6 transition-all duration-300 hover:shadow-2xl group">
+            <div class="space-y-3 sm:space-y-4">
+              <h3 class="text-base sm:text-lg md:text-xl font-semibold text-[#7A3E1D] text-center mb-2 sm:mb-3 md:mb-4">What Can I Do?</h3>
+              
+           
+              <div class="mb-3 sm:mb-4">
+                <h4 class="text-sm sm:text-base md:text-lg font-semibold text-[#7A3E1D] mb-1.5 sm:mb-2">Programming Languages</h4>
+                
+                <div class="space-y-2 sm:space-y-3">
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">HTML</span>
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">80%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-1.5 sm:h-2">
+                      <div class="bg-[#f18c9b] h-1.5 sm:h-2 rounded-full" style="width: 80%"></div>
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">CSS</span>
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">70%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-1.5 sm:h-2">
+                      <div class="bg-[#EC4899] h-1.5 sm:h-2 rounded-full" style="width: 70%"></div>
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">JavaScript</span>
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">60%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-1.5 sm:h-2">
+                      <div class="bg-[#7A3E1D] h-1.5 sm:h-2 rounded-full" style="width: 60%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+         
+              <div>
+                <h4 class="text-sm sm:text-base md:text-lg font-semibold text-[#7A3E1D] mb-1.5 sm:mb-2">Tools, Frameworks & Platforms</h4>
+                
+                <div class="space-y-2 sm:space-y-3">
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">Figma</span>
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">65%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-1.5 sm:h-2">
+                      <div class="bg-[#f18c9b] h-1.5 sm:h-2 rounded-full" style="width: 65%"></div>
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">Node.js</span>
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">55%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-1.5 sm:h-2">
+                      <div class="bg-[#EC4899] h-1.5 sm:h-2 rounded-full" style="width: 55%"></div>
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">MySQL</span>
+                      <span class="text-[#7A3E1D] font-medium text-xs sm:text-sm">45%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-1.5 sm:h-2">
+                      <div class="bg-[#7A3E1D] h-1.5 sm:h-2 rounded-full" style="width: 45%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+    
+            <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-[#f18c9b] to-[#EC4899] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="relative w-full bg-gradient-to-br from-[#fef7e8] to-[#fbf0d1] py-8 sm:py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-10">
+        <div class="text-center mb-6 sm:mb-8">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-[#7A3E1D]">My <span class="text-[#f18c9b]">Projects</span></h2>
+          <div class="w-16 sm:w-20 md:w-24 h-1 bg-[#f18c9b] mx-auto mt-2"></div>
+        </div>
+        
+        <div class="flex flex-col md:flex-row items-center gap-6 sm:gap-8 md:gap-10">
+        
+          <div class="w-full md:w-2/3 relative max-w-4xl mx-auto overflow-hidden">
+            <!-- Projects -->
+            <div class="carousel-container flex transition-transform duration-500 ease-in-out">
+              <!-- Project 1 - TriGo -->
+              <div class="carousel-card min-w-full px-2 sm:px-4">
+                <div class="bg-white rounded-xl sm:rounded-2xl shadow-lg sm:shadow-xl overflow-hidden">
+                  <div class="md:flex">
+                    <div class="md:shrink-0">
+                      <img 
+                        src="public/TriGo.png" 
+                        alt="TriGo Booking Platform" 
+                        class="h-32 sm:h-48 md:h-64 w-full md:w-80 object-cover"
+                      />
+                    </div>
+                    <div class="p-4 sm:p-6 md:p-8">
+                      <div class="uppercase tracking-wide text-xs sm:text-sm text-[#f18c9b] font-semibold">Booking Platform</div>
+                      <h3 class="mt-1 sm:mt-2 text-base sm:text-lg md:text-xl font-bold text-[#7A3E1D]">TriGo</h3>
+                      <p class="mt-2 sm:mt-4 text-[#7A3E1D]/80 text-xs sm:text-sm md:text-base">
+                        A booking platform for Mamburao that allows residents to book tricycles for transportation. Built with PHP, MySQL, HTML, CSS, and JavaScript.
+                      </p>
+                      <div class="mt-3 sm:mt-6 flex flex-wrap gap-1 sm:gap-2">
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#EC4899]/20 text-[#EC4899] text-xs font-semibold rounded-full">PHP</span>
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#7A3E1D]/20 text-[#7A3E1D] text-xs font-semibold rounded-full">MySQL</span>
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#F59E0B]/20 text-[#F59E0B] text-xs font-semibold rounded-full">HTML/CSS</span>
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#EC4899]/20 text-[#EC4899] text-xs font-semibold rounded-full">JavaScript</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Project  2 - eShelf -->
+              <div class="carousel-card min-w-full px-2 sm:px-4">
+                <div class="bg-white rounded-xl sm:rounded-2xl shadow-lg sm:shadow-xl overflow-hidden">
+                  <div class="md:flex">
+                    <div class="md:shrink-0">
+                      <img 
+                        src="public/eShelf.png" 
+                        alt="eShelf Book Reservation System" 
+                        class="h-32 sm:h-48 md:h-64 w-full md:w-80 object-cover"
+                      />
+                    </div>
+                    <div class="p-4 sm:p-6 md:p-8">
+                      <div class="uppercase tracking-wide text-xs sm:text-sm text-[#f18c9b] font-semibold">Library System</div>
+                      <h3 class="mt-1 sm:mt-2 text-base sm:text-lg md:text-xl font-bold text-[#7A3E1D]">eShelf</h3>
+                      <p class="mt-2 sm:mt-4 text-[#7A3E1D]/80 text-xs sm:text-sm md:text-base">
+                        A book reservation system for OMSC-Mamburao that allows students to reserve and keep track of their borrowed books. Developed using PHP, MySQL, HTML, CSS, and JavaScript.
+                      </p>
+                      <div class="mt-3 sm:mt-6 flex flex-wrap gap-1 sm:gap-2">
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#EC4899]/20 text-[#EC4899] text-xs font-semibold rounded-full">PHP</span>
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#7A3E1D]/20 text-[#7A3E1D] text-xs font-semibold rounded-full">MySQL</span>
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#F59E0B]/20 text-[#F59E0B] text-xs font-semibold rounded-full">HTML/CSS</span>
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#EC4899]/20 text-[#EC4899] text-xs font-semibold rounded-full">JavaScript</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Project 3 - CoolHub -->
+              <div class="carousel-card min-w-full px-2 sm:px-4">
+                <div class="bg-white rounded-xl sm:rounded-2xl shadow-lg sm:shadow-xl overflow-hidden">
+                  <div class="md:flex">
+                    <div class="md:shrink-0">
+                      <img 
+                        src="public/CoolHub.png" 
+                        alt="CoolHub Academic Platform UI Design" 
+                        class="h-32 sm:h-48 md:h-64 w-full md:w-80 object-cover"
+                      />
+                    </div>
+                    <div class="p-4 sm:p-6 md:p-8">
+                      <div class="uppercase tracking-wide text-xs sm:text-sm text-[#f18c9b] font-semibold">UI Design</div>
+                      <h3 class="mt-1 sm:mt-2 text-base sm:text-lg md:text-xl font-bold text-[#7A3E1D]">CoolHub</h3>
+                      <p class="mt-2 sm:mt-4 text-[#7A3E1D]/80 text-xs sm:text-sm md:text-base">
+                        UI design for a platform that helps students find clients who need assistance with academic purposes. Designed with focus on usability and intuitive navigation.
+                      </p>
+                      <div class="mt-3 sm:mt-6 flex flex-wrap gap-1 sm:gap-2">
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#EC4899]/20 text-[#EC4899] text-xs font-semibold rounded-full">UI/UX Design</span>
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#7A3E1D]/20 text-[#7A3E1D] text-xs font-semibold rounded-full">Figma</span>
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#F59E0B]/20 text-[#F59E0B] text-xs font-semibold rounded-full">Prototyping</span>
+                        <span class="px-2 py-1 sm:px-3 sm:py-1 bg-[#EC4899]/20 text-[#EC4899] text-xs font-semibold rounded-full">Research</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex justify-center mt-4 sm:mt-6 md:mt-8 space-x-1 sm:space-x-2">
+              <button id="prev-project" class="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 rounded-full bg-[#f18c9b] text-white flex items-center justify-center hover:bg-[#EC4899] transition-colors">
+                <svg class="w-3 h-3 sm:w-4 sm:h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+              </button>
+              <button id="next-project" class="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 rounded-full bg-[#f18c9b] text-white flex items-center justify-center hover:bg-[#EC4899] transition-colors">
+                <svg class="w-3 h-3 sm:w-4 sm:h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+            
+
+            <div class="flex justify-center mt-3 sm:mt-4 md:mt-6 space-x-1 sm:space-x-2">
+              <div class="indicator active w-1.5 h-1.5 sm:w-2 sm:h-2 md:w-3 md:h-3 bg-[#f18c9b] rounded-full cursor-pointer"></div>
+              <div class="indicator w-1.5 h-1.5 sm:w-2 sm:h-2 md:w-3 md:h-3 bg-gray-300 rounded-full cursor-pointer"></div>
+              <div class="indicator w-1.5 h-1.5 sm:w-2 sm:h-2 md:w-3 md:h-3 bg-gray-300 rounded-full cursor-pointer"></div>
+            </div>
+          </div>
+
+          <div class="w-full md:w-1/3 flex justify-center">
+            <img 
+              src="public/projects.png" 
+              alt="Projects Chibi" 
+              class="w-48 sm:w-64 md:w-[350px] max-w-full object-contain"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REFLECTION SECTION -->
+    <section id="reflection" class="relative w-full bg-gradient-to-br from-[#fdf9f1] to-[#f5e6d3] py-8 sm:py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-10">
+        <div class="text-center mb-6 sm:mb-8">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-[#7A3E1D]">My <span class="text-[#f18c9b]">Reflection</span></h2>
+          <div class="w-16 sm:w-20 md:w-24 h-1 bg-[#f18c9b] mx-auto mt-2"></div>
+        </div>
+        
+        <div class="flex flex-col md:flex-row items-center gap-6 sm:gap-8 md:gap-10">
+    
+          <div class="w-full md:w-1/2 bg-white rounded-xl sm:rounded-2xl shadow-lg sm:shadow-xl p-4 sm:p-6 transition-all duration-300 hover:shadow-2xl group">
+            <div class="space-y-3 sm:space-y-4">
+              <h3 class="text-base sm:text-lg md:text-xl font-semibold text-[#7A3E1D] text-center mb-3 sm:mb-4">Learning Journey</h3>
+              
+              <div class="space-y-3 sm:space-y-4">
+                <p class="text-[#7A3E1D]/80 text-center leading-relaxed text-xs sm:text-sm md:text-base">
+                  Building this portfolio has been an incredible learning experience. From designing the UI to implementing responsive layouts, every step taught me valuable skills in web development and user experience design.
+                </p>
+                
+                <div class="text-center pt-3 sm:pt-4">
+                  <button 
+                    onclick="openReflectionModal()"
+                    class="px-4 py-2 sm:px-6 sm:py-3 bg-white text-[#7A3E1D] rounded-full font-medium hover:bg-[#fdf9f1] transition-colors text-xs sm:text-sm shadow-lg border border-[#7A3E1D]/20"
+                  >
+                    View Detailed Reflection
+                  </button>
+                </div>
+              </div>
+            </div>
+            
+
+            <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-[#f18c9b] to-[#EC4899] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+          </div>
+          
+          <div class="w-full md:w-1/3 flex justify-center">
+            <img 
+              src="public/services.png" 
+              alt="Reflection Chibi" 
+              class="w-48 sm:w-64 md:w-[350px] max-w-full object-contain"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="relative w-full bg-gradient-to-br from-[#f0f7fd] to-[#dae9f5] py-8 sm:py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-10">
+        <div class="text-center mb-6 sm:mb-8">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-[#7A3E1D]">Get In <span class="text-[#f18c9b]">Touch</span></h2>
+          <div class="w-16 sm:w-20 md:w-24 h-1 bg-[#f18c9b] mx-auto mt-2"></div>
+        </div>
+        
+        <div class="flex flex-col md:flex-row items-center gap-6 sm:gap-8 md:gap-10">
+          <!-- Contact Form (Not Functional) -->
+          <div class="w-full md:w-2/3 bg-white rounded-xl sm:rounded-2xl shadow-lg sm:shadow-xl p-3 sm:p-4 md:p-6 transition-all duration-300 hover:shadow-2xl group">
+            <form class="space-y-2 sm:space-y-3">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-2 sm:gap-3">
+                <div>
+                  <label class="block text-[#7A3E1D] font-medium mb-1 text-xs sm:text-sm">Name</label>
+                  <input 
+                    type="text" 
+                    class="w-full px-2 py-1.5 sm:px-3 sm:py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#f18c9b] bg-[#fdf9f1] text-xs sm:text-sm"
+                    placeholder="Your Name"
+                  >
+                </div>
+                <div>
+                  <label class="block text-[#7A3E1D] font-medium mb-1 text-xs sm:text-sm">Email</label>
+                  <input 
+                    type="email" 
+                    class="w-full px-2 py-1.5 sm:px-3 sm:py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#f18c9b] bg-[#fdf9f1] text-xs sm:text-sm"
+                    placeholder="Your Email"
+                  >
+                </div>
+              </div>
+              <div>
+                <label class="block text-[#7A3E1D] font-medium mb-1 text-xs sm:text-sm">Subject</label>
+                <input 
+                  type="text" 
+                  class="w-full px-2 py-1.5 sm:px-3 sm:py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#f18c9b] bg-[#fdf9f1] text-xs sm:text-sm"
+                  placeholder="Subject"
+                >
+              </div>
+              <div>
+                <label class="block text-[#7A3E1D] font-medium mb-1 text-xs sm:text-sm">Message</label>
+                <textarea 
+                  rows="2"
+                  class="w-full px-2 py-1.5 sm:px-3 sm:py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#f18c9b] bg-[#fdf9f1] text-xs sm:text-sm"
+                  placeholder="Your Message"
+                ></textarea>
+              </div>
+              <div class="text-center">
+                <button 
+                  type="button"
+                  class="px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 bg-white text-[#7A3E1D] rounded-full font-bold hover:bg-[#fdf9f1] transition-colors text-sm sm:text-base md:text-lg shadow-xl border border-[#7A3E1D]/20"
+                >
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+          
+        
+          <div class="w-full md:w-1/3 flex justify-center">
+            <img 
+              src="public/contact.png" 
+              alt="Contact Chibi" 
+              class="w-48 sm:w-64 md:w-[350px] max-w-full object-contain"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#7A3E1D] text-white py-4 sm:py-6">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-10">
+        <div class="flex flex-col items-center justify-center">
+          <img 
+            src="public/logo.png" 
+            alt="Logo" 
+            class="h-6 sm:h-8 w-auto mb-3 sm:mb-4"
+          />
+          <p class="text-xs sm:text-sm">&copy; 2026 Clairey Anne. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- REFLECTION (answer) MODAL -->
+    <div id="reflection-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+      <div class="bg-white rounded-xl sm:rounded-2xl max-w-2xl w-full mx-4 max-h-[80vh] overflow-y-auto">
+        <div class="p-4 sm:p-6">
+          <div class="flex justify-between items-center mb-4 sm:mb-6">
+            <h3 class="text-lg sm:text-xl md:text-2xl font-bold text-[#7A3E1D]">Portfolio Reflection</h3>
+            <button onclick="closeReflectionModal()" class="text-[#7A3E1D] hover:text-[#EC4899] text-xl sm:text-2xl">
+              &times;
+            </button>
+          </div>
+          
+          <div class="space-y-4 sm:space-y-6">
+            <div>
+              <h4 class="font-bold text-[#7A3E1D] mb-1.5 sm:mb-2 text-sm sm:text-base md:text-lg">What technologies did you use and why?</h4>
+              <p class="text-[#7A3E1D]/80 text-xs sm:text-sm md:text-base">
+                I used HTML, CSS, and JavaScript together with the Tailwind CSS framework. I chose these because they are commonly used in frontend development, and they help in building responsive designs faster. However, since this was my first time using Tailwind, I found it a bit challenging to turn my planned design into reality.
+              </p>
+            </div>
+            
+            <div>
+              <h4 class="font-bold text-[#7A3E1D] mb-1.5 sm:mb-2 text-sm sm:text-base md:text-lg">Which parts of the portfolio were easiest for you?</h4>
+              <p class="text-[#7A3E1D]/80 text-xs sm:text-sm md:text-base">
+                The HTML structure and basic layout were the easiest parts for me. Creating the navigation and the overall structure of the portfolio felt natural. Choosing the color scheme was also easy because I already had a clear idea of the warm and inviting look I wanted to achieve.
+              </p>
+            </div>
+            
+            <div>
+              <h4 class="font-bold text-[#7A3E1D] mb-1.5 sm:mb-2 text-sm sm:text-base md:text-lg">Which parts were most challenging?</h4>
+              <p class="text-[#7A3E1D]/80 text-xs sm:text-sm md:text-base">
+                The most challenging part was using Tailwind CSS in my design. Positioning elements correctly, especially centering them, was difficult at first. Although the final result wasn't exactly the same as my original design, I was still able to make it work. Implementing the carousel for the projects section was also challenging.
+              </p>
+            </div>
+            
+            <div>
+              <h4 class="font-bold text-[#7A3E1D] mb-1.5 sm:mb-2 text-sm sm:text-base md:text-lg">What technologies are you most interested in learning?</h4>
+              <p class="text-[#7A3E1D]/80 text-xs sm:text-sm md:text-base">
+                I'm very interested in learning Artificial Intelligence. After working with React.js and Tailwind, I also became curious about learning more frontend frameworks to create more dynamic interfaces. I'm interested in Node.js for backend development and database technologies like Laravel, which I've heard about from a friend. I also want to explore mobile development and learn more about UI/UX design.
+              </p>
+            </div>
+            
+            <div>
+              <h4 class="font-bold text-[#7A3E1D] mb-1.5 sm:mb-2 text-sm sm:text-base md:text-lg">What kind of applications do you want to build in the future?</h4>
+              <p class="text-[#7A3E1D]/80 text-xs sm:text-sm md:text-base">
+                In the future, I want to build an application that creates opportunities for people with Down syndrome. My goal is to develop an app that helps bridge the gap between people with and without disabilities by improving communication and connection. I want to create something meaningful that promotes understanding, inclusion, and real interaction.
+              </p>
+            </div>
+          </div>
+          
+          <div class="mt-6 sm:mt-8 text-center">
+            <button 
+              onclick="closeReflectionModal()"
+              class="px-4 py-2 sm:px-6 sm:py-3 bg-white text-[#7A3E1D] rounded-full font-medium hover:bg-[#fdf9f1] transition-colors border border-[#7A3E1D]/20 text-xs sm:text-sm"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <script type="module" src="/src/main.jsx"></script>
+    <script src="/src/mobile.js"></script>
+  </div>
+</body>
+</html>
